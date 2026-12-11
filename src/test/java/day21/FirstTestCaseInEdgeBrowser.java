@@ -4,6 +4,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.testng.annotations.Test;
 
 /*Test case
 1. Launch Browser (Chrome)
@@ -14,7 +15,9 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 
 
 public class FirstTestCaseInEdgeBrowser {
-		public static void main(String[] args) {
+
+	@Test
+	public void firstTestBrowser() {
 			
 //			System.out.println("testing....");
 

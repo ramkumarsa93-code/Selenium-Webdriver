@@ -2,6 +2,7 @@ package day21;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
 
 /*Test case
 1. Launch Browser (Chrome)
@@ -12,7 +13,8 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class FirstTestCase {
 
-	public static void main(String[] args) {
+	@Test
+	public void firstTestMethod() {
 		
 //		System.out.println("testing....");
 
