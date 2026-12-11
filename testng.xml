@@ -5,7 +5,7 @@
 <suite name="Selenium Automation Suite" verbose="2">
 
     <test name="Regression Test Cases">
-
+	
         <classes>
             <class name="day21.FirstTestCase"/>
             <class name="day21.FirstTestCaseInEdgeBrowser"/>
