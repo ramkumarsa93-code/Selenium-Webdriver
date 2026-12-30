@@ -6,6 +6,7 @@
             <class name="day21.FirstTestCase"/>
             <class name="day21.FirstTestCaseInEdgeBrowser"/>
             <class name="day22.LocatorsDemo"/>
+            <class name="day22.AmazonTest"/>
         </classes>
 
   </test> <!-- Test -->
